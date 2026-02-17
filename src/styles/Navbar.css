@@ -1,0 +1,24 @@
+﻿/* Navbar Styles */
+.navbar {
+  background: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand:hover {
+  cursor: pointer;
+}
+
+.btn-outline-success:hover,
+.btn-success:hover {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding: 1rem 0;
+  }
+  
+  .navbar-collapse .nav-item {
+    padding: 0.25rem 0;
+  }
+}

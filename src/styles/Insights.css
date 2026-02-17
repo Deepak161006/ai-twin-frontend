@@ -1,0 +1,51 @@
+.insights-page {
+  min-height: calc(100vh - 120px);
+  padding-top: 80px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.prediction-card {
+  background: linear-gradient(135deg, #f0fff4 0%, #dcfce7 100%);
+  border: 2px solid #86efac !important;
+}
+
+.option-card {
+  border: 2px solid #e9ecef;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.option-card:hover {
+  border-color: #198754;
+  background: #f8f9fa;
+  transform: translateY(-2px);
+}
+
+.option-card.selected {
+  border-color: #198754;
+  background: rgba(25, 135, 84, 0.1);
+}
+
+.analyzing-animation span {
+  animation: pulse 1.5s ease-in-out infinite;
+  display: inline-block;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.recommendation-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recommendation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1) !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}

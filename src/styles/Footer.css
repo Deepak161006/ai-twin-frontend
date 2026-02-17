@@ -1,0 +1,8 @@
+/* Footer Styles */
+.footer {
+  margin-top: auto;
+}
+
+.footer a:hover {
+  color: #10b981 !important;
+}
